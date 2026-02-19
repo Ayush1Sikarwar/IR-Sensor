@@ -15,29 +15,12 @@
 const int IR_PIN = 2;
 int sensorState = 0;
 
-/**
- * @brief Initialize serial communication and configure IR sensor pin.
- * @details
- * Starts the Serial port at 9600 baud for logging and configures `IR_PIN` as an input.
- * This function runs once after the microcontroller resets or powers up.
- * @author Ayush1Sikarwar
- * @date 2026-02-17
- */
 void setup() {
     Serial.begin(9600);
     pinMode(IR_PIN, INPUT);
     Serial.println("IR Obstacle Detection System Initialized");
 }
 
-/**
- * @brief Read the IR sensor and print obstacle status.
- * @details
- * Continuously reads the digital state of `IR_PIN`. If the sensor reads LOW,
- * an obstacle is reported; otherwise, no obstacle is reported. A delay is
- * applied between readings to reduce serial output frequency.
- * @author shre-coder638
- * @date 2026-02-18
- */
 void loop() {
     sensorState = digitalRead(IR_PIN);
 
