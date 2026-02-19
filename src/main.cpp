@@ -1,7 +1,7 @@
 #include <Arduino.h>
 
 /**
- * @file `main.cpp`
+ * @file main.cpp
  * @brief Embedded Obstacle Detection System using an IR proximity sensor
  * @author Aayush1Sikarwar
  * @date 2026-02-17
